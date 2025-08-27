@@ -1,0 +1,50 @@
+{
+    "locations": [
+        {
+            "url": "https://cyrilz87.net/",
+            "title": "[Open NX] Egg Fried Rice Shop",
+            "action": "add"
+        },
+        {
+            "url": "https://myrincon.es/net/Zenten",
+            "title": "Kronos Zenten Shop",
+            "action": "add"
+        },
+        {
+            "url": "http://switchbr.com/",
+            "title": "[Open NX] SwitchBR",
+            "action": "add"
+        },
+        {
+            "url": "https://tinfoil.oragne.dev/tinfoil.json",
+            "title": "oragne shop",
+            "action": "add"
+        },
+        {
+            "url": "https://free.worldigital-brasil.com",
+            "title": "[Open NX] world digital",
+            "action": "add"
+        },
+        {
+            "url": "https://nx-retro.ghostland.at",
+            "title": "Ghost eShop Retro NX",
+            "action": "add"
+        },
+        {
+            "url": "https://opennx.github.io/tinfoil.json",
+            "title": "open nx",
+            "action": "add"
+        },
+        {
+            "url": "https://tinfoilhost.voxhost.fr/",
+            "title": "Voxhost Tinfoil Server",
+            "action": "add"
+        },
+        {
+            "url": "https://nx-saves.ghostland.at",
+            "title": "[Open NX] NX Shared Saves",
+            "action": "add"
+        }
+    ],
+    "success": "商店來源已成功更新！"
+}
